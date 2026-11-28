@@ -2,13 +2,27 @@
   <img src="assets/header.jpg" alt="SolWhale Labs — Solana builder" width="100%">
 </p>
 
-Solana builder. Open-source on-chain tools: [SolWhale Watch](https://github.com/solwhalelabs/solwhale-watch) (whale and wallet reports) and [AutoCall](https://github.com/solwhalelabs/autocall) (devnet prediction market, keeper-settled).
+SolWhale Labs builds Solana tools and on-chain reports. Whale and wallet reports are live; every other service below is marked with its current status.
 
-## Projects
+## Services
 
-- **[SolWhale Watch](https://github.com/solwhalelabs/solwhale-watch)** — Open-source, read-only scanner for large SOL and SPL-token transfers from public on-chain data (MVP).
-- **[AutoCall](https://github.com/solwhalelabs/autocall)** — A prediction market on Solana devnet, settled by an automated keeper from the Pyth price feed. [Live demo](https://solwhalelabs.github.io/autocall/) (test tokens only).
-- **[TabTally](https://github.com/solwhalelabs/tabtally)** — Split a bill on-chain and settle in GNOT. A Gno.land realm built for the Gnome Tavern hackathon.
+- **SolWhale Watch / SolWhale Pro** — Whale and wallet reports. **Live.** [Checkout](https://solwhalelabs.github.io/solwhale-watch-pay/) · [Sample whale report](https://solwhalelabs.github.io/solwhale-watch-pay/samples/whale-report-2026-11-28.html) · [Open-source scanner](https://github.com/solwhalelabs/solwhale-watch)
+- **Wallet Health Check** (free) — **In development, not live yet.**
+- **Reclaim SOL** and **Dust Sweeper** — They take a 3% fee, shown before you approve. **In development, not live yet.**
+- **Contract Check** — Quick security reviews from $49. Not a full audit; no guarantee that code is safe. **In development, not live yet.**
+
+## Open-source tools
+
+- **[sol-token-check](https://github.com/solwhalelabs/sol-token-check)** — A read-only command-line tool that reads a Solana token's public on-chain data and lists facts and flags.
+- **[solana-pay-verify](https://github.com/solwhalelabs/solana-pay-verify)** — A read-only Python library and CLI that builds Solana Pay transfer-request URLs and verifies on-chain that a payment for an order has landed.
+- **[AutoCall](https://github.com/solwhalelabs/autocall)** — A prediction market on Solana devnet, settled by an automated keeper from the Pyth price feed. [Devnet demo](https://solwhalelabs.github.io/autocall/) (test tokens only).
+- **[Sealbook](https://github.com/solwhalelabs/sealbook)** — A public notary on Gno.land: record a file's sha256 fingerprint on chain, attest short claims, and revoke them. Testnet only (Onyx).
+- **[TabTally](https://github.com/solwhalelabs/tabtally)** — Split the bill on-chain and settle up in GNOT. A Gno.land realm. Testnet only (Onyx).
+
+## Contests entered
+
+- [DoraHacks BUIDL 52359 (Sealbook)](https://dorahacks.io/buidl/52359) — Entered.
+- [DoraHacks BUIDL 52275 (TabTally)](https://dorahacks.io/buidl/52275) — Entered.
 
 ## Stack
 
