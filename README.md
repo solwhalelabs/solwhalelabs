@@ -19,3 +19,15 @@ Solana builder. Open-source on-chain tools: [SolWhale Watch](https://github.com/
 [X @sks1578](https://x.com/sks1578)
 
 Not financial advice. SolWhale Watch is a research tool on public data. AutoCall runs on devnet with test tokens only.
+
+## Support / Tip jar
+
+Tips are voluntary and support open-source tools; no perks or returns.
+
+SOL (Solana): `AqonEmRNsrRY3tSimigHpj2zYRgAZEJy9H6HtvQxNEg6`
+
+<img src="assets/tip-sol-qr.png" alt="QR code for the SOL tip address" width="160">
+
+Optional EVM: `0x8e0cdEf77A8e9514ae9408e524ed397F5Ea764ae`
+
+Tip page: https://sks1578.github.io/solwhale-watch/tip/
