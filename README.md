@@ -1,0 +1,21 @@
+<p align="center">
+  <img src="assets/header.jpg" alt="sks1578 — Solana builder" width="100%">
+</p>
+
+Solana builder. Open-source on-chain tools: [SolWhale Watch](https://github.com/sks1578/solwhale-watch) (whale and wallet reports) and [AutoCall](https://github.com/sks1578/autocall) (devnet prediction market, keeper-settled).
+
+## Projects
+
+- **[SolWhale Watch](https://github.com/sks1578/solwhale-watch)** — Open-source, read-only scanner for large SOL and SPL-token transfers from public on-chain data (MVP).
+- **[AutoCall](https://github.com/sks1578/autocall)** — A prediction market on Solana devnet, settled by an automated keeper from the Pyth price feed. [Live demo](https://sks1578.github.io/autocall/) (test tokens only).
+- **[TabTally](https://github.com/sks1578/tabtally)** — Split a bill on-chain and settle in GNOT. A Gno.land realm built for the Gnome Tavern hackathon.
+
+## Stack
+
+![Solana](https://img.shields.io/badge/Solana-14F195?style=flat-square&logo=solana&logoColor=0E0E10)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+
+[X @sks1578](https://x.com/sks1578)
+
+Not financial advice. SolWhale Watch is a research tool on public data. AutoCall runs on devnet with test tokens only.
