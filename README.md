@@ -31,7 +31,7 @@ SolWhale Labs builds Solana tools and on-chain reports. Whale and wallet reports
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
-[X @sks1578](https://x.com/sks1578)
+[X @sks1578](https://x.com/sks1578) · Email: [hello@solwhalelabs.com](mailto:hello@solwhalelabs.com) · Order or refund questions: [support@solwhalelabs.com](mailto:support@solwhalelabs.com)
 
 Not financial advice. SolWhale Watch is a research tool on public data. AutoCall runs on devnet with test tokens only.
 
