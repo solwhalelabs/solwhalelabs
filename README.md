@@ -1,14 +1,14 @@
 <p align="center">
-  <img src="assets/header.jpg" alt="sks1578 — Solana builder" width="100%">
+  <img src="assets/header.jpg" alt="SolWhale Labs — Solana builder" width="100%">
 </p>
 
-Solana builder. Open-source on-chain tools: [SolWhale Watch](https://github.com/sks1578/solwhale-watch) (whale and wallet reports) and [AutoCall](https://github.com/sks1578/autocall) (devnet prediction market, keeper-settled).
+Solana builder. Open-source on-chain tools: [SolWhale Watch](https://github.com/solwhalelabs/solwhale-watch) (whale and wallet reports) and [AutoCall](https://github.com/solwhalelabs/autocall) (devnet prediction market, keeper-settled).
 
 ## Projects
 
-- **[SolWhale Watch](https://github.com/sks1578/solwhale-watch)** — Open-source, read-only scanner for large SOL and SPL-token transfers from public on-chain data (MVP).
-- **[AutoCall](https://github.com/sks1578/autocall)** — A prediction market on Solana devnet, settled by an automated keeper from the Pyth price feed. [Live demo](https://sks1578.github.io/autocall/) (test tokens only).
-- **[TabTally](https://github.com/sks1578/tabtally)** — Split a bill on-chain and settle in GNOT. A Gno.land realm built for the Gnome Tavern hackathon.
+- **[SolWhale Watch](https://github.com/solwhalelabs/solwhale-watch)** — Open-source, read-only scanner for large SOL and SPL-token transfers from public on-chain data (MVP).
+- **[AutoCall](https://github.com/solwhalelabs/autocall)** — A prediction market on Solana devnet, settled by an automated keeper from the Pyth price feed. [Live demo](https://solwhalelabs.github.io/autocall/) (test tokens only).
+- **[TabTally](https://github.com/solwhalelabs/tabtally)** — Split a bill on-chain and settle in GNOT. A Gno.land realm built for the Gnome Tavern hackathon.
 
 ## Stack
 
@@ -30,4 +30,4 @@ SOL (Solana): `AqonEmRNsrRY3tSimigHpj2zYRgAZEJy9H6HtvQxNEg6`
 
 Optional EVM: `0x8e0cdEf77A8e9514ae9408e524ed397F5Ea764ae`
 
-Tip page: https://sks1578.github.io/solwhale-watch/tip/
+Tip page: https://solwhalelabs.github.io/solwhale-watch/tip/
