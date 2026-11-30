@@ -21,6 +21,6 @@ Solana tools, built in the open.
 
 [Tip jar](https://solwhalelabs.com/tip/) — support our open-source work.
 
-[solwhalelabs.com](https://solwhalelabs.com) · [X @sks1578](https://x.com/sks1578) · [Reddit](https://www.reddit.com/user/SolWhaleLabs/) · [hello@solwhalelabs.com](mailto:hello@solwhalelabs.com)
+[solwhalelabs.com](https://solwhalelabs.com) · [X @solwhalelabs](https://x.com/solwhalelabs) · [Reddit](https://www.reddit.com/user/SolWhaleLabs/) · [hello@solwhalelabs.com](mailto:hello@solwhalelabs.com)
 
 Not financial advice.
