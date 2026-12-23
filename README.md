@@ -4,7 +4,7 @@
 
 <h1 align="center">SolWhale Labs</h1>
 
-<p align="center"><strong>Small Solana tools: Dust Sweeper for empty token accounts, token checks and written contract reviews.</strong></p>
+<p align="center"><strong>Internet security tools, website hardening, and NullSpy offline spyware scanner.</strong></p>
 
 <p align="center">
   <a href="https://solwhalelabs.com">solwhalelabs.com</a> ·
@@ -14,33 +14,26 @@
   <a href="mailto:hello@solwhalelabs.com">hello@solwhalelabs.com</a>
 </p>
 
-## Products
+## NullSpy
 
-- **[Dust Sweeper](https://solwhalelabs.com/dust-sweeper/)**: lists the empty token accounts in a Solana wallet and closes the ones you choose. Each transaction is test-run before your wallet asks you to sign. A 5% service fee is taken from recovered SOL, shown before you sign.
-- **[Contract Check](https://solwhalelabs.com/contract-check/)**: a written review of Solana or EVM smart contract code.
-- **[Developer kits on Gumroad](https://solwhalelabs.gumroad.com)**: Framer kits for Web3 dashboards, landing pages and token pages, plus Solana Pay and starter packs.
+- **[NullSpy](https://solwhalelabs.com/nullspy/)**: offline spyware and stalkerware indicator scanner for Android and desktop.
+- **[NullSpy for Android](https://github.com/solwhalelabs/phone-scanner-android)**: on-device Android scanner with no INTERNET permission.
+- **[NullSpy Desktop](https://github.com/solwhalelabs/phone-scanner-desktop)**: local desktop scanner for iPhone backups, App Privacy Reports and Android devices over USB (macOS, Windows, Linux).
+- **[NullSpy Browser Shield](https://github.com/solwhalelabs/nullspy-browser-shield)**: Chrome extension for local link, spyware indicator and lookalike domain checks.
 
-## Open-source tools
+## Website tools and hardening
 
-- **[sol-token-check](https://github.com/solwhalelabs/sol-token-check)**: reads a Solana token's on-chain data and lists facts and flags (mint and freeze authority, Token-2022 extensions, metadata, holders, age). [Web version](https://solwhalelabs.com/sol-token-check/).
-- **[evm-token-check](https://github.com/solwhalelabs/evm-token-check)**: a CLI that reports facts about an EVM token contract, with presets for several EVM chains.
-- **[presigil](https://github.com/solwhalelabs/presigil)**: self-hosted pre-sign policy checks for Solana. It inspects unsigned transactions and never signs, sends or holds keys.
-- **[solwhale-watch](https://github.com/solwhalelabs/solwhale-watch)**: a scanner for large Solana transfers that runs on your own machine.
-- **[solana-pay-verify](https://github.com/solwhalelabs/solana-pay-verify)**: a Python library and CLI that builds Solana Pay requests and checks on-chain that a payment for an order has landed.
+- **[Website scanner](https://solwhalelabs.com/website-scanner/)**: checks a site's security headers and setup.
+- **[All tools](https://solwhalelabs.com/tools/)**: website, email, link, breach and device checks.
+- **[Website Watchdog](https://solwhalelabs.com/watchdog/)**: ongoing monitoring for changes to a website's security setup.
+- **[Services](https://solwhalelabs.com/services/)**: website hardening for security headers, SPF, DKIM and DMARC, plus site fixes.
 
-## Hackathon and grant work
+## Earlier open-source work
 
-- **[AutoCall](https://github.com/solwhalelabs/autocall)**: a prediction-market app on Solana devnet, settled by a keeper from Pyth prices. [Devnet demo](https://solwhalelabs.com/autocall/) (test tokens).
-- **[Guardrail](https://github.com/solwhalelabs/guardrail)**: a spending-policy registry on Gno.land, live on a Gno.land testnet.
-- **[Sealbook](https://github.com/solwhalelabs/sealbook)** and **[TabTally](https://github.com/solwhalelabs/tabtally)**: Gno.land realms, live on a Gno.land testnet.
-- **[Floe](https://github.com/solwhalelabs/floe-daily-puzzle)**: a daily ice-sliding puzzle for Reddit, built on Devvit.
-
-[Our work](https://solwhalelabs.com/work/) lists the code behind our tools, plus hackathon, grant and review work.
+- **[Dust Sweeper](https://solwhalelabs.com/dust-sweeper/)**: lists the empty token accounts in a Solana wallet and closes the ones you choose.
+- **[sol-token-check](https://github.com/solwhalelabs/sol-token-check)**, **[evm-token-check](https://github.com/solwhalelabs/evm-token-check)**, **[presigil](https://github.com/solwhalelabs/presigil)**, **[solwhale-watch](https://github.com/solwhalelabs/solwhale-watch)** and **[solana-pay-verify](https://github.com/solwhalelabs/solana-pay-verify)**: read-only token, transaction and payment checks.
+- Hackathon and grant projects, including [AutoCall](https://github.com/solwhalelabs/autocall), [Guardrail](https://github.com/solwhalelabs/guardrail) and [Floe](https://github.com/solwhalelabs/floe-daily-puzzle), are listed on [our work](https://solwhalelabs.com/work/) page.
 
 ## Writing
 
 Articles and how-tos on [Hashnode](https://solwhalelabs.hashnode.dev/), [Medium](https://medium.com/@solwhalelabs) and [dev.to](https://dev.to/solwhalelabs).
-
----
-
-SolWhale Labs has no token. Not financial advice.
