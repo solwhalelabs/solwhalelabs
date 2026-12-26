@@ -14,6 +14,10 @@
   <a href="mailto:hello@solwhalelabs.com">hello@solwhalelabs.com</a>
 </p>
 
+## SolWhale Android
+
+- **[SolWhale Android Closed testing on Google Play](https://solwhalelabs.com/nullspy/#google-play)**: join the [tester group](https://groups.google.com/g/solwhalelabs-testers), [opt in](https://play.google.com/apps/testing/com.solwhalelabs.app), then install. Source and steps: [solwhale-android](https://github.com/solwhalelabs/solwhale-android).
+
 ## NullSpy
 
 - **[NullSpy](https://solwhalelabs.com/nullspy/)**: offline spyware and stalkerware indicator scanner for Android and desktop.
